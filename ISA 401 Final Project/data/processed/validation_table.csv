@@ -1,0 +1,18 @@
+rule,rows_broken,examples
+LLM: same team twice in one article,0,
+LLM: primary article without exactly 32 teams (travel),0,
+Primary win-total article without 32 teams (gap filled from the second outlet),1,2022 Cleveland Browns
+LLM: value not in the article text (possible hallucination),2,2022_listwire Los Angeles Rams; 2022_listwire New England Patriots
+LLM: evidence quote not found word for word in the article,0,
+LLM: evidence quote does not contain the extracted value,2,2022_listwire Los Angeles Rams; 2022_listwire New England Patriots
+LLM: disagrees with the rule-based parse,2,2022_listwire Los Angeles Rams; 2022_listwire New England Patriots
+"LLM: impossible miles (< 5,000 or > 45,000)",0,
+LLM: impossible time zones (< 0 or > 60),0,
+LLM: impossible win total (< 2.5 or > 13.5),0,
+LLM: a season's 32 win totals don't add up to about 272 games (265–280),0,
+Failed join: LLM row with no matching record,0,
+Missing: team-season without miles or win total,0,
+Records: games played is not 17 (except the cancelled 2022 Bills-Bengals game),0,
+Records: home + road games don't equal games played,0,
+Sources disagree: second travel copy differs (primary kept),11,2023 Baltimore Ravens; 2023 Tampa Bay Buccaneers; 2023 New England Patriots; 2023 Dallas Cowboys
+Sources disagree: second win total differs by more than 1 win (primary kept),0,

@@ -1,0 +1,4 @@
+term,estimate,std.error,statistic,p.value
+(Intercept),0.1266,0.0815,1.5522,0.124
+I(win_total/17),0.7485,0.1595,4.6925,0
+miles_z,-0.0021,0.0176,-0.1209,0.904

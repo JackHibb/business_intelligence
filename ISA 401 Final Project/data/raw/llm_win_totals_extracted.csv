@@ -1,0 +1,224 @@
+article_id,team,win_total,evidence,extracted_on,model
+2022_wt_yahoo,Kansas City Chiefs,10.5,Kansas City Chiefs (10.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Los Angeles Chargers,10.5,Los Angeles Chargers (10.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Denver Broncos,10.5,Denver Broncos (10.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Las Vegas Raiders,8.5,Las Vegas Raiders (8.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Buffalo Bills,11.5,Buffalo Bills (11.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Miami Dolphins,8.5,"Miami Dolphins, (8.5)",2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,New England Patriots,8.5,"NEW ENGLAND PATRIOTS, (8.5)",2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,New York Jets,5.5,NEW YORK JETS (5.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Tennessee Titans,9.5,Tennessee Titans (9.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Indianapolis Colts,9.5,Indianapolis Colts (9.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Jacksonville Jaguars,6.5,Jacksonville Jaguars (6.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Houston Texans,4.5,Houston Texans (4.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Cincinnati Bengals,9.5,Cincinnati Bengals (9.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Baltimore Ravens,9.5,Baltimore Ravens (9.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Pittsburgh Steelers,7.5,Pittsburgh Steelers (7.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Los Angeles Rams,10.5,Los Angeles Rams (10.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,San Francisco 49ers,9.5,San Francisco 49ers (9.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Arizona Cardinals,8.5,Arizona Cardinals (8.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Seattle Seahawks,5.5,Seattle Seahawks (5.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Dallas Cowboys,10.5,Dallas Cowboys (10.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Philadelphia Eagles,9.5,Philadelphia Eagles (9.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,New York Giants,7.5,New York Giants (7.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Washington Commanders,7.5,Washington Commanders (7.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Green Bay Packers,10.5,Green Bay Packers (10.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Minnesota Vikings,9.5,Minnesota Vikings (9.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Detroit Lions,6.5,Detroit Lions (6.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Chicago Bears,6.5,Chicago Bears (6.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Tampa Bay Buccaneers,11.5,Tampa Bay Buccaneers (11.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,New Orleans Saints,8.5,New Orleans Saints (8.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Carolina Panthers,6.5,Carolina Panthers (6.5),2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,Atlanta Falcons,4.5,Atlanta Falcons (4.5),2026-12-02,gpt-5.6-luna
+2022_wt_si,Los Angeles Rams,10.5,Over/under 10.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Arizona Cardinals,8.5,Over/under 8.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,San Francisco 49ers,9.5,Over/under 9.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Seattle Seahawks,5.5,Over/under 5.5 wins: Under.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Dallas Cowboys,10.5,Over/under 10.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Philadelphia Eagles,8.5,Over/under 8.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Washington Commanders,7.5,Over/under 7.5 wins: Under.,2026-12-02,gpt-5.6-luna
+2022_wt_si,New York Giants,6.5,Over/under 6.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Green Bay Packers,11.5,Over/under 11.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Minnesota Vikings,9.5,Over/under 9.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Chicago Bears,6.5,Over/under 6.5 wins: Under.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Detroit Lions,6.5,Over/under 6.5 wins: Under.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Tampa Bay Buccaneers,11.5,Over/under 11.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,New Orleans Saints,8.5,Over/under 8.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Atlanta Falcons,4.5,Over/under 4.5 wins: Under.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Carolina Panthers,6.5,Over/under 6.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Kansas City Chiefs,10.5,Over/under 10.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Las Vegas Raiders,8.5,Over/under 8.5 wins: Over:,2026-12-02,gpt-5.6-luna
+2022_wt_si,Los Angeles Chargers,10.5,Over/under 10.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Denver Broncos,9.5,Over/under 9.5 wins: Over:,2026-12-02,gpt-5.6-luna
+2022_wt_si,Buffalo Bills,11.5,Over/under 11.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,New England Patriots,8.5,Over/under 8.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Miami Dolphins,8.5,Over/under 8.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,New York Jets,5.5,Over/under 5.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Baltimore Ravens,9.5,Over/under 9.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Cincinnati Bengals,9.5,Over/under 9.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Pittsburgh Steelers,7.5,Over/under 7.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Cleveland Browns,9.5,Over/under 9.5: Under.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Tennessee Titans,8.5,Over/under 8.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Indianapolis Colts,9.5,Over/under 9.5 wins: Over.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Houston Texans,4.5,Over/under 4.5 wins: Under.,2026-12-02,gpt-5.6-luna
+2022_wt_si,Jacksonville Jaguars,6.5,"Over/under 6.5 wins: Under, but just slightly.",2026-12-02,gpt-5.6-luna
+2023_wt_br,Arizona Cardinals,3.5,Over/Under: 3.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Atlanta Falcons,8.5,Over/Under: 8.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Baltimore Ravens,10.5,Over/Under: 10.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Buffalo Bills,10.5,Over/Under: 10.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Carolina Panthers,7.5,Over/Under: 7.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Chicago Bears,7.5,Over/Under: 7.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Cincinnati Bengals,10.5,Over/Under: 10.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Cleveland Browns,9.5,Over/Under: 9.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Dallas Cowboys,10.5,Over/Under: 10.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Denver Broncos,8.5,Over/Under: 8.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Detroit Lions,9.5,Over/Under: 9.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Green Bay Packers,7.5,Over/Under: 7.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Houston Texans,6.5,Over/Under: 6.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Indianapolis Colts,6.5,Over/Under: 6.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Jacksonville Jaguars,9.5,Over/Under: 9.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Kansas City Chiefs,11.5,Over/Under: 11.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Las Vegas Raiders,6.5,Over/Under: 6.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Los Angeles Chargers,9.5,Over/Under: 9.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Los Angeles Rams,6.5,Over/Under: 6.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Miami Dolphins,9.5,Over/Under: 9.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Minnesota Vikings,8.5,Over/Under: 8.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,New England Patriots,6.5,Over/Under: 6.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,New Orleans Saints,9.5,Over/Under: 9.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,New York Giants,7.5,Over/Under: 7.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,New York Jets,9.5,Over/Under: 9.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Philadelphia Eagles,11.5,Over/Under: 11.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Pittsburgh Steelers,8.5,Over/Under: 8.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,San Francisco 49ers,10.5,Over/Under: 10.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Seattle Seahawks,9.5,Over/Under: 9.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Tampa Bay Buccaneers,6.5,Over/Under: 6.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Tennessee Titans,7.5,Over/Under: 7.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_br,Washington Commanders,6.5,Over/Under: 6.5 Wins,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Buffalo Bills,10.5,Over/Under: 10.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Miami Dolphins,9.5,Over/Under: 9.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,New York Jets,9.5,Over/Under: 9.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,New England Patriots,7.5,Over/Under: 7.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Dallas Cowboys,9.5,Over/Under: 9.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,New York Giants,7.5,Over/Under: 7.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Philadelphia Eagles,11.5,Over/Under: 11.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Washington Commanders,6.5,Over/Under: 6.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Houston Texans,6.5,Over/Under: 6.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Jacksonville Jaguars,9.5,Over/Under: 9.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Indianapolis Colts,6.5,Over/Under: 6.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Tennessee Titans,7.5,Over/Under: 7.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,New Orleans Saints,9.5,Over/Under: 9.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Atlanta Falcons,8.5,Over/Under: 8.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Carolina Panthers,7.5,Over/Under: 7.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Tampa Bay Buccaneers,6.5,Over/Under: 6.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Baltimore Ravens,10.5,Over/Under: 10.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Pittsburgh Steelers,8.5,Over/Under: 8.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Cleveland Browns,9.5,Over/Under: 9.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Cincinnati Bengals,11.5,Over/Under: 11.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Green Bay Packers,7.5,Over/Under: 7.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Chicago Bears,7.5,Over/Under: 7.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Minnesota Vikings,8.5,Over/Under: 8.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Detroit Lions,9.5,Over/Under: 9.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Kansas City Chiefs,11.5,Over/Under: 11.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Denver Broncos,8.5,Over/Under: 8.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Las Vegas Raiders,6.5,Over/Under: 6.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Los Angeles Chargers,9.5,Over/Under: 9.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Arizona Cardinals,4.5,Over/Under: 4.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,San Francisco 49ers,10.5,Over/Under: 10.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Los Angeles Rams,6.5,Over/Under: 6.5,2026-12-02,gpt-5.6-luna
+2023_wt_fox,Seattle Seahawks,8.5,Over/Under: 8.5,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Arizona Cardinals,6.5,Arizona Cardinals | 6.5 | 6.5 | -150 | +125,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Atlanta Falcons,9.5,Atlanta Falcons | 10.5 | 9.5 | -150 | +125,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Baltimore Ravens,10.5,Baltimore Ravens | 11.5 | 10.5 | -135 | +110,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Buffalo Bills,9.5,Buffalo Bills | 10.5 | 9.5 | -145 | +120,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Carolina Panthers,5.5,Carolina Panthers | 4.5 | 5.5 | -115 | +102,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Chicago Bears,9.5,Chicago Bears | 8.5 | 9.5 | +120 | -150,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Cincinnati Bengals,10.5,Cincinnati Bengals | 10.5 | 10.5 | -125 | -100,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Cleveland Browns,8.5,Cleveland Browns | 8.5 | 8.5 | -135 | +115,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Dallas Cowboys,9.5,Dallas Cowboys | 10.5 | 9.5 | -145 | +120,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Denver Broncos,5.5,Denver Broncos | 5.5 | 5.5 | -140 | +120,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Detroit Lions,10.5,Detroit Lions | 9.5 | 10.5 | -132 | +108,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Green Bay Packers,9.5,Green Bay Packers | 10.5 | 9.5 | -135 | +115,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Houston Texans,9.5,Houston Texans | 9.5 | 9.5 | -140 | +120,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Indianapolis Colts,8.5,Indianapolis Colts | 8.5 | 8.5 | +110 | -130,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Jacksonville Jaguars,8.5,Jacksonville Jaguars | 8.5 | 8.5 | -120 | -100,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Kansas City Chiefs,11.5,Kansas City Chiefs | 11.5 | 11.5 | -115 | -105,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Las Vegas Raiders,6.5,Las Vegas Raiders | 6.5 | 6.5 | -130 | +110,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Los Angeles Chargers,8.5,Los Angeles Chargers | 8.5 | 8.5 | -155 | +130,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Los Angeles Rams,8.5,Los Angeles Rams | 8.5 | 8.5 | -160 | +135,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Miami Dolphins,9.5,Miami Dolphins | 10.5 | 9.5 | -135 | +115,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Minnesota Vikings,6.5,Minnesota Vikings | 6.5 | 6.5 | -140 | +120,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,New England Patriots,4.5,New England Patriots | 4.5 | 4.5 | -135 | +110,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,New Orleans Saints,7.5,New Orleans Saints | 7.5 | 7.5 | -120 | -100,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,New York Giants,6.5,New York Giants | 6.5 | 6.5 | +115 | -135,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,New York Jets,10.5,New York Jets | 9.5 | 10.5 | +115 | -145,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Philadelphia Eagles,10.5,Philadelphia Eagles | 10.5 | 10.5 | -130 | +110,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Pittsburgh Steelers,8.5,Pittsburgh Steelers | 7.5 | 8.5 | +125 | -155,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,San Francisco 49ers,11.5,San Francisco 49ers | 11.5 | 11.5 | +125 | -145,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Seattle Seahawks,7.5,Seattle Seahawks | 7.5 | 7.5 | -150 | +130,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Tampa Bay Buccaneers,7.5,Tampa Bay Buccaneers | 8.5 | 7.5 | -135 | +115,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Tennessee Titans,6.5,Tennessee Titans | 5.5 | 6.5 | +110 | -135,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,Washington Commanders,6.5,Washington Commanders | 7.5 | 6.5 | -130 | +110,2026-12-02,gpt-5.6-luna
+2024_wt_fox,Baltimore Ravens,10.5,"Baltimore Ravens
+Over/Under: 10.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Cincinnati Bengals,10.5,"Cincinnati Bengals
+Over/Under: 10.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Cleveland Browns,8.5,"Cleveland Browns
+Over/Under: 8.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Pittsburgh Steelers,8.5,"Pittsburgh Steelers
+Over/Under: 8.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Houston Texans,9.5,"Houston Texans
+Over/Under: 9.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Indianapolis Colts,8.5,"Indianapolis Colts
+Over/Under: 8.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Jacksonville Jaguars,8.5,"Jacksonville Jaguars
+Over/Under: 8.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Tennessee Titans,6.5,"Tennessee Titans
+Over/Under: 6.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Buffalo Bills,10.5,"Buffalo Bills
+Over/Under: 10.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Miami Dolphins,9.5,"Miami Dolphins
+Over/Under: 9.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,New England Patriots,4.5,"New England Patriots:
+Over/Under: 4.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,New York Jets,9.5,"New York Jets
+Over/Under: 9.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Denver Broncos,5.5,"Denver Broncos
+Over/Under: 5.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Kansas City Chiefs,11.5,"Kansas City Chiefs
+Over/Under: 11.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Las Vegas Raiders,6.5,"Las Vegas Raiders
+Over/Under: 6.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Los Angeles Chargers,8.5,"Los Angeles Chargers
+Over/Under: 8.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Chicago Bears,8.5,"Chicago Bears:
+Over/Under: 8.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Detroit Lions,10.5,"Detroit Lions
+Over/Under: 10.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Green Bay Packers,9.5,"Green Bay Packers
+Over/Under: 9.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Minnesota Vikings,6.5,"Minnesota Vikings
+Over/Under: 6.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Atlanta Falcons,9.5,"Atlanta Falcons
+Over/Under: 9.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Carolina Panthers,5.5,"Carolina Panthers
+Over/Under: 5.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,New Orleans Saints,7.5,"New Orleans Saints
+Over/Under: 7.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Tampa Bay Buccaneers,7.5,"Tampa Bay Buccaneers
+Over/Under: 7.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Dallas Cowboys,10.5,"Dallas Cowboys:
+Over/Under: 10.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,New York Giants,6.5,"New York Giants
+Over/Under: 6.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Philadelphia Eagles,10.5,"Philadelphia Eagles
+Over/Under: 10.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Washington Commanders,6.5,"Washington Commanders
+Over/Under: 6.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Arizona Cardinals,7.5,"Arizona Cardinals
+Over/Under: 7.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Los Angeles Rams,8.5,"Los Angeles Rams
+Over/Under: 8.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,San Francisco 49ers,11.5,"San Francisco 49ers
+Over/Under: 11.5",2026-12-02,gpt-5.6-luna
+2024_wt_fox,Seattle Seahawks,7.5,"Seattle Seahawks
+Over/Under: 7.5",2026-12-02,gpt-5.6-luna

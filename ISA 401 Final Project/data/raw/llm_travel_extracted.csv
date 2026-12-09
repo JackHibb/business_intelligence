@@ -1,0 +1,193 @@
+article_id,league_total_stated,team,miles_traveled,time_zones_crossed,evidence,extracted_on,model
+2023_yahoo,NA,Seattle Seahawks,31600,36,"Total mileage: 31,600",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,San Francisco 49ers,29958,36,"Total mileage: 29,958",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Miami Dolphins,27110,18,"Total mileage: 27,110",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Los Angeles Rams,26332,34,"Total mileage: 26,332",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Los Angeles Chargers,26102,30,"Total mileage: 26,102",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Baltimore Ravens,25442,28,"Total mileage: 25,442",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Arizona Cardinals,25126,26,"Total mileage: 25,126",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Kansas City Chiefs,24156,30,"Total mileage: 24,156",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Tampa Bay Buccaneers,23764,26,"Total mileage: 23,764",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,New England Patriots,23299,26,"Total mileage: 23,299",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Dallas Cowboys,22620,22,"Total mileage: 22,620",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,New York Giants,22614,20,"Total mileage: 22,614",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Las Vegas Raiders,21546,34,"Total mileage: 21,546",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Denver Broncos,19930,32,"Total mileage: 19,930",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Buffalo Bills,19028,18,"Total mileage: 19,028",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Atlanta Falcons,18228,22,"Total mileage: 18,228",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Philadelphia Eagles,17549,16,"Total mileage: 17,549",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Washington Commanders,17498,18,"Total mileage: 17,498",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Tennessee Titans,17022,24,"Total mileage: 17,022",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Jacksonville Jaguars,16854,16,"Total mileage: 16,854",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Pittsburgh Steelers,16525,20,"Total mileage: 16,525",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Indianapolis Colts,16403,16,"Total mileage: 16,403",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Houston Texans,15262,14,"Total mileage: 15,262",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Cleveland Browns,14792,18,"Total mileage: 14,792",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,New Orleans Saints,14490,14,"Total mileage: 14,490",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,New York Jets,14282,12,"Total mileage: 14,282",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Detroit Lions,13923,8,"Total mileage: 13,923",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Minnesota Vikings,13226,16,"Total mileage: 13,226",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Carolina Panthers,12357,12,"Total mileage: 12,357",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Chicago Bears,12253,12,"Total mileage: 12,253",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Green Bay Packers,11956,16,"Total mileage: 11,956",2026-12-02,gpt-5.6-luna
+2023_yahoo,NA,Cincinnati Bengals,11942,12,"Total mileage: 11,942",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Seattle Seahawks,31600,36,"Seahawks | 31,600 | 3,511.11 | 36",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,San Francisco 49ers,29958,36,"49ers | 29,958 | 3,328.66 | 36",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Miami Dolphins,27110,18,"Dolphins | 27,110 | 3,388.75 | 18",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Los Angeles Rams,26332,34,"Rams | 26,332 | 2,925.77 | 34",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Los Angeles Chargers,26102,30,"Chargers | 26,102 | 3,262.75 | 30",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Baltimore Ravens,25442,26,"Ravens | 25,442 | 3,180.25 | 26",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Arizona Cardinals,25126,26,"Cardinals | 25,126 | 2,791.77 | 26",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Kansas City Chiefs,24156,30,"Chiefs | 24,156 | 2,684 | 30",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,New England Patriots,23636,24,"Patriots | 23,636 | 2,626.22 | 24",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,New York Giants,22614,20,"Giants | 22,614 | 2,512.66 | 20",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Dallas Cowboys,22440,22,"Cowboys | 22,440 | 2,493.33 | 22",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Las Vegas Raiders,22292,34,"Raiders | 22,292 | 2,786.5 | 34",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Denver Broncos,19930,32,"Broncos | 19,930 | 2,214.44 | 32",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Buffalo Bills,19028,18,"Bills | 19,028 | 2,114.22 | 18",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Atlanta Falcons,18228,20,"Falcons | 18,228 | 2,025.33 | 20",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Tampa Bay Buccaneers,18056,14,"Buccaneers | 18,056 | 2,006.22 | 14",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Philadelphia Eagles,17549,16,"Eagles | 17,549 | 1,949.88 | 16",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Washington Commanders,17498,18,"Commanders | 17,498 | 1,944.22 | 18",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Tennessee Titans,17022,24,"Titans | 17,022 | 1,891.33 | 24",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Jacksonville Jaguars,16854,16,"Jaguars | 16,854 | 2,106.75 | 16",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Pittsburgh Steelers,16536,20,"Steelers | 16,536 | 2,067 | 20",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Indianapolis Colts,16403,16,"Colts | 16,403 | 2,050.37 | 16",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Houston Texans,15248,14,"Texans | 15,248 | 1,906 | 14",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Cleveland Browns,14792,18,"Browns | 14,792 | 1,849.00 | 18",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,New Orleans Saints,14490,14,"Saints | 14,490 | 1,610 | 14",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,New York Jets,14282,12,"Jets | 14,282 | 1,785.25 | 12",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Detroit Lions,13923,8,"Lions | 13,923 | 1,740.37 | 8",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Minnesota Vikings,13226,16,"Vikings | 13,226 | 1,480.66 | 16",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Carolina Panthers,12257,12,"Panthers | 12,257 | 1,391.88 | 12",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Chicago Bears,12253,12,"Bears | 12,253 | 1,361.44 | 12",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Green Bay Packers,11956,16,"Packers | 11,956 | 1,328.44 | 16",2026-12-02,gpt-5.6-luna
+2023_49erswz,NA,Cincinnati Bengals,11942,14,"Bengals | 11,942 | 1,492.75 | 14",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Los Angeles Chargers,26803,36,"Los Angeles Chargers | 26,803 | 36",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Miami Dolphins,25869,16,"Miami Dolphins | 25,869 | 16",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Seattle Seahawks,25797,28,"Seattle Seahawks | 25,797 | 28",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,New England Patriots,25071,26,"New England Patriots | 25,071 | 26",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,San Francisco 49ers,24575,28,"San Francisco 49ers | 24,575 | 28",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Los Angeles Rams,24263,26,"Los Angeles Rams | 24,263 | 26",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Las Vegas Raiders,23345,34,"Las Vegas Raiders | 23,345 | 34",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Philadelphia Eagles,22756,12,"Philadelphia Eagles | 22,756 | 12",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,New York Jets,22397,24,"New York Jets | 22,397 | 24",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Green Bay Packers,22209,16,"Green Bay Packers | 22,209 | 16",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Jacksonville Jaguars,22075,20,"Jacksonville Jaguars | 22,075 | 20",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Carolina Panthers,21288,26,"Carolina Panthers | 21,288 | 26",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Arizona Cardinals,21064,26,"Arizona Cardinals | 21,064 | 26",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Denver Broncos,19670,26,"Denver Broncos | 19,670 | 26",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Chicago Bears,19558,26,"Chicago Bears | 19,558 | 26",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,New York Giants,19295,20,"New York Giants | 19,295 | 20",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Minnesota Vikings,19030,26,"Minnesota Vikings | 19,030 | 26",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Dallas Cowboys,18293,18,"Dallas Cowboys | 18,293 | 18",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Houston Texans,18052,8,"Houston Texans | 18,052 | 8",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Kansas City Chiefs,16719,24,"Kansas City Chiefs | 16,719 | 24",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Buffalo Bills,16710,14,"Buffalo Bills | 16,710 | 14",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Baltimore Ravens,15424,12,"Baltimore Ravens | 15,424 | 12",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Tampa Bay Buccaneers,15303,12,"Tampa Bay Buccaneers | 15,303 | 12",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Detroit Lions,14328,22,"Detroit Lions | 14,328 | 22",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Cleveland Browns,13998,12,"Cleveland Browns | 13,998 | 12",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Tennessee Titans,13311,16,"Tennessee Titans | 13,311 | 16",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,New Orleans Saints,13084,14,"New Orleans Saints | 13,084 | 14",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Atlanta Falcons,12416,14,"Atlanta Falcons | 12,416 | 14",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Pittsburgh Steelers,12047,10,"Pittsburgh Steelers | 12,047 | 10",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Indianapolis Colts,11497,12,"Indianapolis Colts | 11,497 | 12",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Cincinnati Bengals,10611,12,"Cincinnati Bengals | 10,611 | 12",2026-12-02,gpt-5.6-luna
+2024_cbs,NA,Washington Commanders,10550,18,"Washington Commanders | 10,550 | 18",2026-12-02,gpt-5.6-luna
+2024_br,NA,Los Angeles Chargers,26803,36,"Los Angeles Chargers: 26,803 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Miami Dolphins,25869,NA,"Miami Dolphins: 25,869 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Seattle Seahawks,25797,NA,"Seattle Seahawks: 25,797 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,New England Patriots,25071,NA,"New England Patriots: 25,071 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,San Francisco 49ers,24575,NA,"San Francisco 49ers: 24,575 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Los Angeles Rams,24263,NA,"Los Angeles Rams: 24,263 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Las Vegas Raiders,23345,NA,"Las Vegas Raiders: 23,345 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Philadelphia Eagles,22756,NA,"Philadelphia Eagles: 22,756 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,New York Jets,22397,NA,"New York Jets: 22,397 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Green Bay Packers,22209,NA,"Green Bay Packers: 22,209 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Jacksonville Jaguars,22075,NA,"Jacksonville Jaguars: 22,075 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Carolina Panthers,21288,NA,"Carolina Panthers: 21,288 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Arizona Cardinals,21064,NA,"Arizona Cardinals: 21,064 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Denver Broncos,19670,NA,"Denver Broncos: 19,670 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Chicago Bears,19558,NA,"Chicago Bears: 19,558 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,New York Giants,19295,NA,"New York Giants: 19,295 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Minnesota Vikings,19030,NA,"Minnesota Vikings: 19,030 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Dallas Cowboys,18293,NA,"Dallas Cowboys: 18,293 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Houston Texans,18052,NA,"Houston Texans: 18,052 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Kansas City Chiefs,16719,NA,"Kansas City Chiefs: 16,719 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Buffalo Bills,16710,NA,"Buffalo Bills: 16,710 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Baltimore Ravens,15424,NA,"Baltimore Ravens: 15,424 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Tampa Bay Buccaneers,15303,NA,"Tampa Bay Buccaneers: 15,303 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Detroit Lions,14328,NA,"Detroit Lions: 14,328 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Cleveland Browns,13998,NA,"Cleveland Browns: 13,998 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Tennessee Titans,13311,NA,"Tennessee Titans: 13,311 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,New Orleans Saints,13084,NA,"New Orleans Saints: 13,084 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Atlanta Falcons,12416,NA,"Atlanta Falcons: 12,416 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Pittsburgh Steelers,12047,NA,"Pittsburgh Steelers: 12,047 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Indianapolis Colts,11497,NA,"Indianapolis Colts: 11,497 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Cincinnati Bengals,10611,NA,"Cincinnati Bengals: 10,611 miles",2026-12-02,gpt-5.6-luna
+2024_br,NA,Washington Commanders,10550,NA,"Washington Commanders: 10,550 miles",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Pittsburgh Steelers,6442,0,"Pittsburgh Steelers, 6,442 miles, 0 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Detroit Lions,8348,8,"Detroit Lions, 8,348 miles, 8 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Baltimore Ravens,9500,2,"Baltimore Ravens, 9,500, 2 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Cleveland Browns,9986,2,"Cleveland Browns, 9,986 miles, 2 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Chicago Bears,10086,8,"Chicago Bears, 10,086 miles, 8 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Cincinnati Bengals,10836,4,"Cincinnati Bengals, 10,836 miles, 4 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Tennessee Titans,12484,14,"Tennessee Titans, 12,484 miles, 14 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Washington Commanders,13670,12,"Washington Commanders, 13,670 miles, 12 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Philadelphia Eagles,13940,10,"Philadelphia Eagles, 13,940 miles, 10 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Buffalo Bills,13984,10,"Buffalo Bills, 13,984 miles, 10 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Indianapolis Colts,14260,18,"Indianapolis Colts, 14,260 miles, 18 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Atlanta Falcons,15648,14,"Atlanta Falcons, 15,648 miles, 14 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,New York Jets,16154,14,"New York Jets, 16,154 miles, 14 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Houston Texans,16224,14,"Houton Texans, 16,224 miles, 14 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Carolina Panthers,16494,14,"Carolina Panthers, 16,494 miles, 14 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Kansas City Chiefs,17746,22,"Kansas City Chiefs, 17,746 miles, 22 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Los Angeles Rams,17204,20,"Los Angeles Rams, 17,204 miles, 20 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Green Bay Packers,17794,22,"Green Bay Packers, 17,794 miles, 22 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Minnesota Vikings,18360,22,"Minnesota Vikings, 18,360 miles, 22 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,New England Patriots,18944,14,"New England Patriots, 18,944 miles, 14 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Dallas Cowboys,19566,14,"Dallas Cowboys, 19,566 miles, 14 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Arizona Cardinals,19616,20,"Arizona Cardinals, 19,616 miles, 20 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,New York Giants,20614,22,"New York Giants, 20,614 miles, 22 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Las Vegas Raiders,20734,26,"Las Vegas Raiders, 20,734 miles, 26 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,San Francisco 49ers,20792,22,"San Francisco 49ers, 20,792 miles, 22 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Los Angeles Chargers,23266,30,"Los Angeles Chargers, 23,266 miles, 30 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Tampa Bay Buccaneers,23764,26,"Tampa Bay Buccaneers, 23,764 miles, 26 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,New Orleans Saints,24976,30,"New Orleans Saints, 24,976 miles, 30 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Miami Dolphins,25178,14,"Miami Dolphins, 25,178 miles, 14 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Jacksonville Jaguars,25534,22,"Jacksonville Jaguars, 25,534 miles, 22 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Denver Broncos,27398,32,"Denver Broncos, 27,398 miles, 32 time zones",2026-12-02,gpt-5.6-luna
+2022_yahoofin,NA,Seattle Seahawks,29446,34,"Seattle Seahawks, 29,446 miles, 34 time zones",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Pittsburgh Steelers,6442,0,"travel only 6,442 miles and never leave the Eastern Time Zone",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Detroit Lions,8348,8,"going through 8 time zones over 17 games and adding 8,348 miles",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Baltimore Ravens,9500,2,only be outside their time zone twice while hitting the road for 9.500 miles,2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Cleveland Browns,9986,2,"The Browns will travel through 9,986 miles and also exit the East twice.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Chicago Bears,10086,8,"they will hit 8 time zones, it will only carry them through 10,086 miles",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Cincinnati Bengals,10836,4,"all of fou time zones and 10,836 miles",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Tennessee Titans,12484,14,"pick up 12,484 miles, they will see their clocks shift 14 times",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Washington Commanders,13670,12,"Make it a dozen time zones and 13,670 miles",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Philadelphia Eagles,13940,10,"get to know each other on planes for 13,940 miles. How about 10-time zone shifts?",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Buffalo Bills,13984,10,"hit the road for 13,984 miles. They will clock 10 time zones.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Indianapolis Colts,14260,18,"The Colts have to travel 14,260 miles but will their time zones are a Peyton Manning-like 18.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Atlanta Falcons,15648,14,"going to journey 15,648 miles and encounter 14 time zones",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,New York Jets,16154,14,"They will be challenged by 16,154 miles and 14 time zones.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Houston Texans,16224,14,"going to trek 16,224 miles and 14 times zones over the 17-game season",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Carolina Panthers,16494,14,"The travel schedule is 16,494 miles and 14 time zones.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Kansas City Chiefs,16746,22,"will travel 16,746 miles and there are 22 time zones on their docket.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Los Angeles Rams,17204,20,"top the 17,000-mile mark by 204 and will hit 20 time zones.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Green Bay Packers,17794,22,"chunk of the 17,794 miles and 22 times zones",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Minnesota Vikings,18360,22,"get the No. 22 when it comes to time zones but their travel mileage will tick to 18,360 miles.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,New England Patriots,18944,14,clock in 56 short of that plateau with 14 time zones,2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Dallas Cowboys,19566,14,"America's Team goes for 19,566 miles and 14 time zones.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Arizona Cardinals,19616,20,"Arizona is at the 20 mark for time zones and 19,616 miles",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,New York Giants,20614,22,"Giants go for 22 time zones — yes, there is an international game — and 20,614 miles.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Las Vegas Raiders,20734,26,"team notches 26 times zones and 20,734 miles.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,San Francisco 49ers,20792,22,"Niners, who pile up 20,792 miles and 22 time zones.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Los Angeles Chargers,23266,30,"30 time zones while traveling 23,266 miles",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Tampa Bay Buccaneers,23764,26,"big slice of the 23,764 miles and 26 time zones.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,New Orleans Saints,24976,30,"If you want to be precise, call it 24,976.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Miami Dolphins,25178,14,"out of water for 25,178 miles but only 14 time zones",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Jacksonville Jaguars,25534,22,"hitting 22 time zones with Doug Pederson and 25,534 miles.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Denver Broncos,27398,32,"The Broncos are at 32 time zones and 27,398 miles.",2026-12-02,gpt-5.6-luna
+2022_listwire,NA,Seattle Seahawks,29446,34,"34 time zones and a league-high 29,446 miles",2026-12-02,gpt-5.6-luna

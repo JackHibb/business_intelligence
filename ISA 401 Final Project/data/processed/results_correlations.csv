@@ -1,0 +1,10 @@
+cut,n,x,y,r,p
+Raw: miles vs. win %,96,miles_z,win_pct,-0.007,0.944
+Raw: miles vs. road win %,96,miles_z,road_win_pct,-0.012,0.91
+Check: Vegas win total vs. actual wins,96,win_total,wins_17,0.437,0
+Confounder: miles vs. Vegas win total,96,miles_z,win_total,0.009,0.93
+Main: miles vs. wins vs. Vegas,96,miles_z,wins_vs_vegas,-0.014,0.894
+Main: time zones vs. wins vs. Vegas,96,tz_z,wins_vs_vegas,-0.02,0.843
+2022 only,32,miles_z,wins_vs_vegas,-0.08,0.663
+2023 only,32,miles_z,wins_vs_vegas,0.177,0.332
+2024 only,32,miles_z,wins_vs_vegas,-0.078,0.673

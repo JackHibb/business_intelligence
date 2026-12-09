@@ -1,0 +1,13 @@
+article_id,dataset,season,role,outlet,url,n_chars,scraped_on
+2022_yahoofin,travel,2022,primary,Yahoo (C. Popejoy),https://finance.yahoo.com/news/travelling-distance-every-nfl-team-183339711.html,5550,2026-12-08
+2022_listwire,travel,2022,secondary,Yahoo (List Wire),https://sports.yahoo.com/many-miles-nfl-team-travel-214925409.html,7339,2026-12-08
+2023_yahoo,travel,2023,primary,Yahoo Sports,https://sports.yahoo.com/32-nfl-team-travel-totals-141532544.html,4299,2026-12-08
+2023_49erswz,travel,2023,secondary,49ers Webzone,https://www.49erswebzone.com/articles/168907-49ers-2nd-most-traveled-nfl-team-2023/,5726,2026-12-08
+2024_cbs,travel,2024,primary,CBS Sports,https://www.cbssports.com/nfl/news/nfl-schedule-2024-full-list-of-how-many-miles-each-team-will-travel-and-time-zones-they-will-cross/,3541,2026-12-08
+2024_br,travel,2024,secondary,Bleacher Report,https://bleacherreport.com/articles/10121164-nfl-schedule-release-2024-travel-mileage-totals-for-all-32-teams-ahead-of-reveal,4710,2026-12-08
+2022_wt_yahoo,win_total,2022,primary,"Yahoo Sports (Tipico, 8/28)",https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,16283,2026-12-08
+2022_wt_si,win_total,2022,secondary,Sports Illustrated (9/2),https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,19059,2026-12-08
+2023_wt_br,win_total,2023,primary,"Bleacher Report (DraftKings, 9/4)",https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,45795,2026-12-08
+2023_wt_fox,win_total,2023,secondary,Fox Sports (9/4),https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,32173,2026-12-08
+2024_wt_sbd,win_total,2024,primary,"SportsBettingDime (DraftKings, 8/31)",https://www.sportsbettingdime.com/?p=631528,9472,2026-12-08
+2024_wt_fox,win_total,2024,secondary,Fox Sports (8/22),https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,24106,2026-12-08

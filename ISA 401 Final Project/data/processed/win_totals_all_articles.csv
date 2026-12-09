@@ -1,0 +1,224 @@
+article_id,season,role,outlet,team,win_total,evidence,url,extracted_on,model
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Kansas City Chiefs,10.5,Kansas City Chiefs (10.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Los Angeles Chargers,10.5,Los Angeles Chargers (10.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Denver Broncos,10.5,Denver Broncos (10.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Las Vegas Raiders,8.5,Las Vegas Raiders (8.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Buffalo Bills,11.5,Buffalo Bills (11.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Miami Dolphins,8.5,"Miami Dolphins, (8.5)",https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",New England Patriots,8.5,"NEW ENGLAND PATRIOTS, (8.5)",https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",New York Jets,5.5,NEW YORK JETS (5.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Tennessee Titans,9.5,Tennessee Titans (9.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Indianapolis Colts,9.5,Indianapolis Colts (9.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Jacksonville Jaguars,6.5,Jacksonville Jaguars (6.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Houston Texans,4.5,Houston Texans (4.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Cincinnati Bengals,9.5,Cincinnati Bengals (9.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Baltimore Ravens,9.5,Baltimore Ravens (9.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Pittsburgh Steelers,7.5,Pittsburgh Steelers (7.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Los Angeles Rams,10.5,Los Angeles Rams (10.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",San Francisco 49ers,9.5,San Francisco 49ers (9.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Arizona Cardinals,8.5,Arizona Cardinals (8.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Seattle Seahawks,5.5,Seattle Seahawks (5.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Dallas Cowboys,10.5,Dallas Cowboys (10.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Philadelphia Eagles,9.5,Philadelphia Eagles (9.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",New York Giants,7.5,New York Giants (7.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Washington Commanders,7.5,Washington Commanders (7.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Green Bay Packers,10.5,Green Bay Packers (10.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Minnesota Vikings,9.5,Minnesota Vikings (9.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Detroit Lions,6.5,Detroit Lions (6.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Chicago Bears,6.5,Chicago Bears (6.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Tampa Bay Buccaneers,11.5,Tampa Bay Buccaneers (11.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",New Orleans Saints,8.5,New Orleans Saints (8.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Carolina Panthers,6.5,Carolina Panthers (6.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_yahoo,2022,primary,"Yahoo Sports (Tipico, 8/28)",Atlanta Falcons,4.5,Atlanta Falcons (4.5),https://ca.sports.yahoo.com/news/nfl-betting-guide-jets-inspire-195049602.html,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Los Angeles Rams,10.5,Over/under 10.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Arizona Cardinals,8.5,Over/under 8.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),San Francisco 49ers,9.5,Over/under 9.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Seattle Seahawks,5.5,Over/under 5.5 wins: Under.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Dallas Cowboys,10.5,Over/under 10.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Philadelphia Eagles,8.5,Over/under 8.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Washington Commanders,7.5,Over/under 7.5 wins: Under.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),New York Giants,6.5,Over/under 6.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Green Bay Packers,11.5,Over/under 11.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Minnesota Vikings,9.5,Over/under 9.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Chicago Bears,6.5,Over/under 6.5 wins: Under.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Detroit Lions,6.5,Over/under 6.5 wins: Under.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Tampa Bay Buccaneers,11.5,Over/under 11.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),New Orleans Saints,8.5,Over/under 8.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Atlanta Falcons,4.5,Over/under 4.5 wins: Under.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Carolina Panthers,6.5,Over/under 6.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Kansas City Chiefs,10.5,Over/under 10.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Las Vegas Raiders,8.5,Over/under 8.5 wins: Over:,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Los Angeles Chargers,10.5,Over/under 10.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Denver Broncos,9.5,Over/under 9.5 wins: Over:,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Buffalo Bills,11.5,Over/under 11.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),New England Patriots,8.5,Over/under 8.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Miami Dolphins,8.5,Over/under 8.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),New York Jets,5.5,Over/under 5.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Baltimore Ravens,9.5,Over/under 9.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Cincinnati Bengals,9.5,Over/under 9.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Pittsburgh Steelers,7.5,Over/under 7.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Cleveland Browns,9.5,Over/under 9.5: Under.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Tennessee Titans,8.5,Over/under 8.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Indianapolis Colts,9.5,Over/under 9.5 wins: Over.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Houston Texans,4.5,Over/under 4.5 wins: Under.,https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2022_wt_si,2022,secondary,Sports Illustrated (9/2),Jacksonville Jaguars,6.5,"Over/under 6.5 wins: Under, but just slightly.",https://www.si.com/nfl/2022/09/02/win-total-predictions-fan-nation-2022,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Arizona Cardinals,3.5,Over/Under: 3.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Atlanta Falcons,8.5,Over/Under: 8.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Baltimore Ravens,10.5,Over/Under: 10.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Buffalo Bills,10.5,Over/Under: 10.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Carolina Panthers,7.5,Over/Under: 7.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Chicago Bears,7.5,Over/Under: 7.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Cincinnati Bengals,10.5,Over/Under: 10.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Cleveland Browns,9.5,Over/Under: 9.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Dallas Cowboys,10.5,Over/Under: 10.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Denver Broncos,8.5,Over/Under: 8.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Detroit Lions,9.5,Over/Under: 9.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Green Bay Packers,7.5,Over/Under: 7.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Houston Texans,6.5,Over/Under: 6.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Indianapolis Colts,6.5,Over/Under: 6.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Jacksonville Jaguars,9.5,Over/Under: 9.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Kansas City Chiefs,11.5,Over/Under: 11.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Las Vegas Raiders,6.5,Over/Under: 6.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Los Angeles Chargers,9.5,Over/Under: 9.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Los Angeles Rams,6.5,Over/Under: 6.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Miami Dolphins,9.5,Over/Under: 9.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Minnesota Vikings,8.5,Over/Under: 8.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",New England Patriots,6.5,Over/Under: 6.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",New Orleans Saints,9.5,Over/Under: 9.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",New York Giants,7.5,Over/Under: 7.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",New York Jets,9.5,Over/Under: 9.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Philadelphia Eagles,11.5,Over/Under: 11.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Pittsburgh Steelers,8.5,Over/Under: 8.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",San Francisco 49ers,10.5,Over/Under: 10.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Seattle Seahawks,9.5,Over/Under: 9.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Tampa Bay Buccaneers,6.5,Over/Under: 6.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Tennessee Titans,7.5,Over/Under: 7.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_br,2023,primary,"Bleacher Report (DraftKings, 9/4)",Washington Commanders,6.5,Over/Under: 6.5 Wins,https://bleacherreport.com/articles/10087903-nfl-2023-overunder-wins-breakdown-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Buffalo Bills,10.5,Over/Under: 10.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Miami Dolphins,9.5,Over/Under: 9.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),New York Jets,9.5,Over/Under: 9.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),New England Patriots,7.5,Over/Under: 7.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Dallas Cowboys,9.5,Over/Under: 9.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),New York Giants,7.5,Over/Under: 7.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Philadelphia Eagles,11.5,Over/Under: 11.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Washington Commanders,6.5,Over/Under: 6.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Houston Texans,6.5,Over/Under: 6.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Jacksonville Jaguars,9.5,Over/Under: 9.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Indianapolis Colts,6.5,Over/Under: 6.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Tennessee Titans,7.5,Over/Under: 7.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),New Orleans Saints,9.5,Over/Under: 9.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Atlanta Falcons,8.5,Over/Under: 8.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Carolina Panthers,7.5,Over/Under: 7.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Tampa Bay Buccaneers,6.5,Over/Under: 6.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Baltimore Ravens,10.5,Over/Under: 10.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Pittsburgh Steelers,8.5,Over/Under: 8.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Cleveland Browns,9.5,Over/Under: 9.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Cincinnati Bengals,11.5,Over/Under: 11.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Green Bay Packers,7.5,Over/Under: 7.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Chicago Bears,7.5,Over/Under: 7.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Minnesota Vikings,8.5,Over/Under: 8.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Detroit Lions,9.5,Over/Under: 9.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Kansas City Chiefs,11.5,Over/Under: 11.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Denver Broncos,8.5,Over/Under: 8.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Las Vegas Raiders,6.5,Over/Under: 6.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Los Angeles Chargers,9.5,Over/Under: 9.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Arizona Cardinals,4.5,Over/Under: 4.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),San Francisco 49ers,10.5,Over/Under: 10.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Los Angeles Rams,6.5,Over/Under: 6.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2023_wt_fox,2023,secondary,Fox Sports (9/4),Seattle Seahawks,8.5,Over/Under: 8.5,https://www.foxsports.com/stories/nfl/2023-nfl-over-under-win-total-odds-predictions-picks-for-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Arizona Cardinals,6.5,Arizona Cardinals | 6.5 | 6.5 | -150 | +125,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Atlanta Falcons,9.5,Atlanta Falcons | 10.5 | 9.5 | -150 | +125,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Baltimore Ravens,10.5,Baltimore Ravens | 11.5 | 10.5 | -135 | +110,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Buffalo Bills,9.5,Buffalo Bills | 10.5 | 9.5 | -145 | +120,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Carolina Panthers,5.5,Carolina Panthers | 4.5 | 5.5 | -115 | +102,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Chicago Bears,9.5,Chicago Bears | 8.5 | 9.5 | +120 | -150,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Cincinnati Bengals,10.5,Cincinnati Bengals | 10.5 | 10.5 | -125 | -100,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Cleveland Browns,8.5,Cleveland Browns | 8.5 | 8.5 | -135 | +115,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Dallas Cowboys,9.5,Dallas Cowboys | 10.5 | 9.5 | -145 | +120,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Denver Broncos,5.5,Denver Broncos | 5.5 | 5.5 | -140 | +120,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Detroit Lions,10.5,Detroit Lions | 9.5 | 10.5 | -132 | +108,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Green Bay Packers,9.5,Green Bay Packers | 10.5 | 9.5 | -135 | +115,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Houston Texans,9.5,Houston Texans | 9.5 | 9.5 | -140 | +120,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Indianapolis Colts,8.5,Indianapolis Colts | 8.5 | 8.5 | +110 | -130,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Jacksonville Jaguars,8.5,Jacksonville Jaguars | 8.5 | 8.5 | -120 | -100,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Kansas City Chiefs,11.5,Kansas City Chiefs | 11.5 | 11.5 | -115 | -105,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Las Vegas Raiders,6.5,Las Vegas Raiders | 6.5 | 6.5 | -130 | +110,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Los Angeles Chargers,8.5,Los Angeles Chargers | 8.5 | 8.5 | -155 | +130,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Los Angeles Rams,8.5,Los Angeles Rams | 8.5 | 8.5 | -160 | +135,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Miami Dolphins,9.5,Miami Dolphins | 10.5 | 9.5 | -135 | +115,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Minnesota Vikings,6.5,Minnesota Vikings | 6.5 | 6.5 | -140 | +120,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",New England Patriots,4.5,New England Patriots | 4.5 | 4.5 | -135 | +110,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",New Orleans Saints,7.5,New Orleans Saints | 7.5 | 7.5 | -120 | -100,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",New York Giants,6.5,New York Giants | 6.5 | 6.5 | +115 | -135,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",New York Jets,10.5,New York Jets | 9.5 | 10.5 | +115 | -145,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Philadelphia Eagles,10.5,Philadelphia Eagles | 10.5 | 10.5 | -130 | +110,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Pittsburgh Steelers,8.5,Pittsburgh Steelers | 7.5 | 8.5 | +125 | -155,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",San Francisco 49ers,11.5,San Francisco 49ers | 11.5 | 11.5 | +125 | -145,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Seattle Seahawks,7.5,Seattle Seahawks | 7.5 | 7.5 | -150 | +130,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Tampa Bay Buccaneers,7.5,Tampa Bay Buccaneers | 8.5 | 7.5 | -135 | +115,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Tennessee Titans,6.5,Tennessee Titans | 5.5 | 6.5 | +110 | -135,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_sbd,2024,primary,"SportsBettingDime (DraftKings, 8/31)",Washington Commanders,6.5,Washington Commanders | 7.5 | 6.5 | -130 | +110,https://www.sportsbettingdime.com/?p=631528,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Baltimore Ravens,10.5,"Baltimore Ravens
+Over/Under: 10.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Cincinnati Bengals,10.5,"Cincinnati Bengals
+Over/Under: 10.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Cleveland Browns,8.5,"Cleveland Browns
+Over/Under: 8.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Pittsburgh Steelers,8.5,"Pittsburgh Steelers
+Over/Under: 8.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Houston Texans,9.5,"Houston Texans
+Over/Under: 9.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Indianapolis Colts,8.5,"Indianapolis Colts
+Over/Under: 8.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Jacksonville Jaguars,8.5,"Jacksonville Jaguars
+Over/Under: 8.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Tennessee Titans,6.5,"Tennessee Titans
+Over/Under: 6.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Buffalo Bills,10.5,"Buffalo Bills
+Over/Under: 10.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Miami Dolphins,9.5,"Miami Dolphins
+Over/Under: 9.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),New England Patriots,4.5,"New England Patriots:
+Over/Under: 4.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),New York Jets,9.5,"New York Jets
+Over/Under: 9.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Denver Broncos,5.5,"Denver Broncos
+Over/Under: 5.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Kansas City Chiefs,11.5,"Kansas City Chiefs
+Over/Under: 11.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Las Vegas Raiders,6.5,"Las Vegas Raiders
+Over/Under: 6.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Los Angeles Chargers,8.5,"Los Angeles Chargers
+Over/Under: 8.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Chicago Bears,8.5,"Chicago Bears:
+Over/Under: 8.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Detroit Lions,10.5,"Detroit Lions
+Over/Under: 10.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Green Bay Packers,9.5,"Green Bay Packers
+Over/Under: 9.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Minnesota Vikings,6.5,"Minnesota Vikings
+Over/Under: 6.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Atlanta Falcons,9.5,"Atlanta Falcons
+Over/Under: 9.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Carolina Panthers,5.5,"Carolina Panthers
+Over/Under: 5.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),New Orleans Saints,7.5,"New Orleans Saints
+Over/Under: 7.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Tampa Bay Buccaneers,7.5,"Tampa Bay Buccaneers
+Over/Under: 7.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Dallas Cowboys,10.5,"Dallas Cowboys:
+Over/Under: 10.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),New York Giants,6.5,"New York Giants
+Over/Under: 6.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Philadelphia Eagles,10.5,"Philadelphia Eagles
+Over/Under: 10.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Washington Commanders,6.5,"Washington Commanders
+Over/Under: 6.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Arizona Cardinals,7.5,"Arizona Cardinals
+Over/Under: 7.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Los Angeles Rams,8.5,"Los Angeles Rams
+Over/Under: 8.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),San Francisco 49ers,11.5,"San Francisco 49ers
+Over/Under: 11.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna
+2024_wt_fox,2024,secondary,Fox Sports (8/22),Seattle Seahawks,7.5,"Seattle Seahawks
+Over/Under: 7.5",https://www.foxsports.com/stories/nfl/2024-25-nfl-over-under-win-total-odds-predictions-picks-all-32-teams,2026-12-02,gpt-5.6-luna

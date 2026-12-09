@@ -1,0 +1,12 @@
+dataset,season,team,primary_source,miles_traveled,time_zones_crossed,second_outlet,second_miles,second_tz,travel_disputed,win_total,wt_teams_reported,wt_source,wt_url,wt_evidence,wt_filled_from_secondary,alt_wt_source,alt_win_total,wt_gap,wt_disputed
+travel,2023,Baltimore Ravens,Yahoo Sports,25442,28,49ers Webzone,25442,26,TRUE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+travel,2023,Tampa Bay Buccaneers,Yahoo Sports,23764,26,49ers Webzone,18056,14,TRUE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+travel,2023,New England Patriots,Yahoo Sports,23299,26,49ers Webzone,23636,24,TRUE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+travel,2023,Dallas Cowboys,Yahoo Sports,22620,22,49ers Webzone,22440,22,TRUE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+travel,2023,Las Vegas Raiders,Yahoo Sports,21546,34,49ers Webzone,22292,34,TRUE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+travel,2023,Atlanta Falcons,Yahoo Sports,18228,22,49ers Webzone,18228,20,TRUE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+travel,2023,Pittsburgh Steelers,Yahoo Sports,16525,20,49ers Webzone,16536,20,TRUE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+travel,2023,Houston Texans,Yahoo Sports,15262,14,49ers Webzone,15248,14,TRUE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+travel,2023,Carolina Panthers,Yahoo Sports,12357,12,49ers Webzone,12257,12,TRUE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+travel,2023,Cincinnati Bengals,Yahoo Sports,11942,12,49ers Webzone,11942,14,TRUE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+travel,2022,Kansas City Chiefs,Yahoo (C. Popejoy),17746,22,Yahoo (List Wire),16746,22,TRUE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA

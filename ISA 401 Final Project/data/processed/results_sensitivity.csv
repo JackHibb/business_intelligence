@@ -1,0 +1,4 @@
+cut,n,x,y,r,p
+Primary values (main result),96,miles_z,wins_vs_vegas,-0.014,0.894
+Disputed rows use the second outlet,96,miles_z,wins_vs_vegas,-0.025,0.81
+Disputed rows dropped,85,miles_z,wins_vs_vegas,-0.057,0.605

@@ -1,0 +1,7 @@
+Check,Result
+LLM vs. rule-based (regex) read,381 of 383 numbers match (the other 2: the LLM correctly did math the article implied)
+Evidence quotes,383 of 383 found word for word in the article
+Planted errors,6 of 6 caught
+Second outlet per season (win totals),"Exact for 26–27 teams a season, rest within 1 win (r = 0.98)"
+Re-run from scratch,Every mile and win total identical
+Records vs. Wikipedia (2022),32 of 32 W-L-T match
